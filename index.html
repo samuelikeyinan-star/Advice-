@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advice Generator App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+      :root {
+        --Blue-200: hsl(193, 38%, 86%);
+        --Green-300: hsl(150, 100%, 66%);
+
+        --Blue-600: hsl(217, 19%, 38%);
+        --Blue-900: hsl(217, 19%, 24%);
+        --Blue-950: hsl(218, 23%, 16%);
+      }
+    </style>
+  </head>
+  <body class="bg-[var(--Blue-950)] w-[375px] m-auto px-[10px] md:w-[1440px]">
+    <div
+      class="bg-[var(--Blue-900)] h-[250px] flex flex-col items-center mt-[200px] px-[20px] py-[50px] relative rounded-[10px] md:w-[400px] md:mx-auto"
+    >
+      <div class="flex flex-col items-center">
+        <h1
+          id="advice"
+          class="text-[var(--Green-300)] font-normal text-[10px] font-[Manrope] pt-[5px]"
+        >
+          ADVICE #117
+        </h1>
+        <p
+          id="text"
+          class="text-[var(--Blue-200)] text-[20px] font-[Manrope] font-extrabold text-center pt-[20px]"
+        >
+          "It is easy to sit up and take notice, what's difficult is getting up
+          and taking action."
+        </p>
+        <img
+          src="/images/pattern-divider-desktop.svg"
+          alt=""
+          class="pt-[20px] text-[var(--Blue-200)]"
+        />
+        <button
+          id="click"
+          class="bg-[var(--Green-300)] absolute bottom-[-25px] p-[10px] rounded-full hover:shadow-[0_0_25px] hover:shadow-green-300"
+        >
+          <img src="/images/icon-dice.svg" alt="" />
+        </button>
+      </div>
+    </div>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
